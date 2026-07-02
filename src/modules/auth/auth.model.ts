@@ -11,12 +11,12 @@ interface RefreshTokenAttributes {
 
 interface RefreshTokenCreationAttributes extends Optional<RefreshTokenAttributes, 'id' | 'createdAt'> {}
 
-export class RefreshToken extends Model<RefreshTokenAttributes, RefreshTokenCreationAttributes> implements RefreshTokenAttributes {
-  public id!: number;
-  public userId!: number;
-  public token!: string;
-  public expiresAt!: Date;
-  public createdAt!: Date;
+export class RefreshToken extends Model<RefreshTokenAttributes, RefreshTokenCreationAttributes>   implements RefreshTokenAttributes {
+  declare id: number;
+  declare userId: number;
+  declare token: string;
+  declare expiresAt: Date;
+  declare createdAt: Date;
 }
 
 RefreshToken.init(

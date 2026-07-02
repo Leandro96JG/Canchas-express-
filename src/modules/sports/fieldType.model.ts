@@ -9,10 +9,10 @@ interface FieldTypeAttributes {
 
 interface FieldTypeCreationAttributes extends Optional<FieldTypeAttributes, 'id'> {}
 
-export class FieldType extends Model<FieldTypeAttributes, FieldTypeCreationAttributes> implements FieldTypeAttributes {
-  public id!: number;
-  public sportId!: number;
-  public name!: string;
+export class FieldType extends Model<FieldTypeAttributes, FieldTypeCreationAttributes>   implements FieldTypeAttributes {
+  declare id: number;
+  declare sportId: number;
+  declare name: string;
 }
 
 FieldType.init(

@@ -7,10 +7,10 @@ interface ComplexEmployeeAttributes {
   complexRole: 'OWNER' | 'ADMIN' | 'STAFF';
 }
 
-export class ComplexEmployee extends Model<ComplexEmployeeAttributes> implements ComplexEmployeeAttributes {
-  public complexId!: number;
-  public userId!: number;
-  public complexRole!: 'OWNER' | 'ADMIN' | 'STAFF';
+export class ComplexEmployee extends Model<ComplexEmployeeAttributes>   implements ComplexEmployeeAttributes {
+  declare complexId: number;
+  declare userId: number;
+  declare complexRole: 'OWNER' | 'ADMIN' | 'STAFF';
 }
 
 ComplexEmployee.init(

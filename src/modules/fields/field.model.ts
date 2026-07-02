@@ -15,16 +15,16 @@ interface FieldAttributes {
 
 interface FieldCreationAttributes extends Optional<FieldAttributes, 'id' | 'description' | 'status' | 'createdAt' | 'deletedAt'> {}
 
-export class Field extends Model<FieldAttributes, FieldCreationAttributes> implements FieldAttributes {
-  public id!: number;
-  public complexId!: number;
-  public fieldTypeId!: number;
-  public name!: string;
-  public description!: string | null;
-  public pricePerHour!: number;
-  public status!: 'AVAILABLE' | 'MAINTENANCE' | 'DISABLED';
-  public createdAt!: Date;
-  public deletedAt!: Date | null;
+export class Field extends Model<FieldAttributes, FieldCreationAttributes>   implements FieldAttributes {
+  declare id: number;
+  declare complexId: number;
+  declare fieldTypeId: number;
+  declare name: string;
+  declare description: string | null;
+  declare pricePerHour: number;
+  declare status: 'AVAILABLE' | 'MAINTENANCE' | 'DISABLED';
+  declare createdAt: Date;
+  declare deletedAt: Date | null;
 }
 
 Field.init(

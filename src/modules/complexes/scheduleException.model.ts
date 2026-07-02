@@ -12,13 +12,13 @@ interface ScheduleExceptionAttributes {
 
 interface ScheduleExceptionCreationAttributes extends Optional<ScheduleExceptionAttributes, 'id' | 'fieldId' | 'reason'> {}
 
-export class ScheduleException extends Model<ScheduleExceptionAttributes, ScheduleExceptionCreationAttributes> implements ScheduleExceptionAttributes {
-  public id!: number;
-  public complexId!: number;
-  public fieldId!: number | null;
-  public startDatetime!: Date;
-  public endDatetime!: Date;
-  public reason!: string | null;
+export class ScheduleException extends Model<ScheduleExceptionAttributes, ScheduleExceptionCreationAttributes>   implements ScheduleExceptionAttributes {
+  declare id: number;
+  declare complexId: number;
+  declare fieldId: number | null;
+  declare startDatetime: Date;
+  declare endDatetime: Date;
+  declare reason: string | null;
 }
 
 ScheduleException.init(

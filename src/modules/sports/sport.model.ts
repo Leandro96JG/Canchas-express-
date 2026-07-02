@@ -8,9 +8,9 @@ interface SportAttributes {
 
 interface SportCreationAttributes extends Optional<SportAttributes, 'id'> {}
 
-export class Sport extends Model<SportAttributes, SportCreationAttributes> implements SportAttributes {
-  public id!: number;
-  public name!: string;
+export class Sport extends Model<SportAttributes, SportCreationAttributes>   implements SportAttributes {
+  declare id: number;
+  declare name: string;
 }
 
 Sport.init(

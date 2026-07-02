@@ -15,16 +15,16 @@ interface UserAttributes {
 
 interface UserCreationAttributes extends Optional<UserAttributes, 'id' | 'phone' | 'createdAt' | 'deletedAt'> {}
 
-export class User extends Model<UserAttributes, UserCreationAttributes> implements UserAttributes {
-  public id!: number;
-  public roleId!: number;
-  public name!: string;
-  public lastname!: string;
-  public email!: string;
-  public password!: string;
-  public phone!: string | null;
-  public createdAt!: Date;
-  public deletedAt!: Date | null;
+export class User extends Model<UserAttributes, UserCreationAttributes>   implements UserAttributes {
+  declare id: number;
+  declare roleId: number;
+  declare name: string;
+  declare lastname: string;
+  declare email: string;
+  declare password: string;
+  declare phone: string | null;
+  declare createdAt: Date;
+  declare deletedAt: Date | null;
 }
 
 User.init(

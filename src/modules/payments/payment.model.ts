@@ -12,13 +12,13 @@ interface PaymentAttributes {
 
 interface PaymentCreationAttributes extends Optional<PaymentAttributes, 'id' | 'paymentDate'> {}
 
-export class Payment extends Model<PaymentAttributes, PaymentCreationAttributes> implements PaymentAttributes {
-  public id!: number;
-  public reservationId!: number;
-  public paymentMethodId!: number;
-  public amount!: number;
-  public paymentType!: 'PARTIAL' | 'FULL';
-  public paymentDate!: Date;
+export class Payment extends Model<PaymentAttributes, PaymentCreationAttributes>   implements PaymentAttributes {
+  declare id: number;
+  declare reservationId: number;
+  declare paymentMethodId: number;
+  declare amount: number;
+  declare paymentType: 'PARTIAL' | 'FULL';
+  declare paymentDate: Date;
 }
 
 Payment.init(

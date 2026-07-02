@@ -16,17 +16,17 @@ interface ReservationAttributes {
 
 interface ReservationCreationAttributes extends Optional<ReservationAttributes, 'id' | 'paidAmount' | 'remainingAmount' | 'createdAt'> {}
 
-export class Reservation extends Model<ReservationAttributes, ReservationCreationAttributes> implements ReservationAttributes {
-  public id!: number;
-  public userId!: number;
-  public fieldId!: number;
-  public statusId!: number;
-  public startDatetime!: Date;
-  public endDatetime!: Date;
-  public totalAmount!: number;
-  public paidAmount!: number;
-  public remainingAmount!: number;
-  public createdAt!: Date;
+export class Reservation extends Model<ReservationAttributes, ReservationCreationAttributes>   implements ReservationAttributes {
+  declare id: number;
+  declare userId: number;
+  declare fieldId: number;
+  declare statusId: number;
+  declare startDatetime: Date;
+  declare endDatetime: Date;
+  declare totalAmount: number;
+  declare paidAmount: number;
+  declare remainingAmount: number;
+  declare createdAt: Date;
 }
 
 Reservation.init(

@@ -8,9 +8,9 @@ interface ReservationStatusAttributes {
 
 interface ReservationStatusCreationAttributes extends Optional<ReservationStatusAttributes, 'id'> {}
 
-export class ReservationStatus extends Model<ReservationStatusAttributes, ReservationStatusCreationAttributes> implements ReservationStatusAttributes {
-  public id!: number;
-  public name!: string;
+export class ReservationStatus extends Model<ReservationStatusAttributes, ReservationStatusCreationAttributes>   implements ReservationStatusAttributes {
+  declare id: number;
+  declare name: string;
 }
 
 ReservationStatus.init(

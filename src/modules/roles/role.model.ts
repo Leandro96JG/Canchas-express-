@@ -8,9 +8,9 @@ interface RoleAttributes {
 
 interface RoleCreationAttributes extends Optional<RoleAttributes, 'id'> {}
 
-export class Role extends Model<RoleAttributes, RoleCreationAttributes> implements RoleAttributes {
-  public id!: number;
-  public name!: string;
+export class Role extends Model<RoleAttributes, RoleCreationAttributes>   implements RoleAttributes {
+  declare id: number;
+  declare name: string;
 }
 
 Role.init(

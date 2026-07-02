@@ -8,9 +8,9 @@ interface AmenityAttributes {
 
 interface AmenityCreationAttributes extends Optional<AmenityAttributes, 'id'> {}
 
-export class Amenity extends Model<AmenityAttributes, AmenityCreationAttributes> implements AmenityAttributes {
-  public id!: number;
-  public name!: string;
+export class Amenity extends Model<AmenityAttributes, AmenityCreationAttributes>   implements AmenityAttributes {
+  declare id: number;
+  declare name: string;
 }
 
 Amenity.init(

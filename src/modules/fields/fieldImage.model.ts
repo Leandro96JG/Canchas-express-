@@ -11,12 +11,12 @@ interface FieldImageAttributes {
 
 interface FieldImageCreationAttributes extends Optional<FieldImageAttributes, 'id' | 'isCover' | 'createdAt'> {}
 
-export class FieldImage extends Model<FieldImageAttributes, FieldImageCreationAttributes> implements FieldImageAttributes {
-  public id!: number;
-  public fieldId!: number;
-  public imageUrl!: string;
-  public isCover!: boolean;
-  public createdAt!: Date;
+export class FieldImage extends Model<FieldImageAttributes, FieldImageCreationAttributes>   implements FieldImageAttributes {
+  declare id: number;
+  declare fieldId: number;
+  declare imageUrl: string;
+  declare isCover: boolean;
+  declare createdAt: Date;
 }
 
 FieldImage.init(

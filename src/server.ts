@@ -10,6 +10,9 @@ async function start() {
     await sequelize.authenticate();
     console.log('Database connection established successfully.');
 
+    await sequelize.sync();
+    console.log('Database tables synchronized.');
+
     app.listen(env.port, () => {
       console.log(`Server running on port ${env.port}`);
       console.log(`API docs: http://localhost:${env.port}/api-docs`);

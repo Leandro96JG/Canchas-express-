@@ -11,12 +11,12 @@ interface ComplexImageAttributes {
 
 interface ComplexImageCreationAttributes extends Optional<ComplexImageAttributes, 'id' | 'isCover' | 'createdAt'> {}
 
-export class ComplexImage extends Model<ComplexImageAttributes, ComplexImageCreationAttributes> implements ComplexImageAttributes {
-  public id!: number;
-  public complexId!: number;
-  public imageUrl!: string;
-  public isCover!: boolean;
-  public createdAt!: Date;
+export class ComplexImage extends Model<ComplexImageAttributes, ComplexImageCreationAttributes>   implements ComplexImageAttributes {
+  declare id: number;
+  declare complexId: number;
+  declare imageUrl: string;
+  declare isCover: boolean;
+  declare createdAt: Date;
 }
 
 ComplexImage.init(

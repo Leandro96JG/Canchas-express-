@@ -12,13 +12,13 @@ interface FieldPricingRuleAttributes {
 
 interface FieldPricingRuleCreationAttributes extends Optional<FieldPricingRuleAttributes, 'id' | 'dayOfWeek'> {}
 
-export class FieldPricingRule extends Model<FieldPricingRuleAttributes, FieldPricingRuleCreationAttributes> implements FieldPricingRuleAttributes {
-  public id!: number;
-  public fieldId!: number;
-  public dayOfWeek!: number | null;
-  public startTime!: string;
-  public endTime!: string;
-  public pricePerHour!: number;
+export class FieldPricingRule extends Model<FieldPricingRuleAttributes, FieldPricingRuleCreationAttributes>   implements FieldPricingRuleAttributes {
+  declare id: number;
+  declare fieldId: number;
+  declare dayOfWeek: number | null;
+  declare startTime: string;
+  declare endTime: string;
+  declare pricePerHour: number;
 }
 
 FieldPricingRule.init(

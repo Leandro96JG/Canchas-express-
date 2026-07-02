@@ -18,19 +18,19 @@ interface SportsComplexAttributes {
 
 interface SportsComplexCreationAttributes extends Optional<SportsComplexAttributes, 'id' | 'createdAt' | 'deletedAt'> {}
 
-export class SportsComplex extends Model<SportsComplexAttributes, SportsComplexCreationAttributes> implements SportsComplexAttributes {
-  public id!: number;
-  public ownerId!: number;
-  public name!: string;
-  public description!: string | null;
-  public address!: string | null;
-  public phone!: string | null;
-  public email!: string | null;
-  public latitude!: number | null;
-  public longitude!: number | null;
-  public reservationPercentageRequired!: number;
-  public createdAt!: Date;
-  public deletedAt!: Date | null;
+export class SportsComplex extends Model<SportsComplexAttributes, SportsComplexCreationAttributes>   implements SportsComplexAttributes {
+  declare id: number;
+  declare ownerId: number;
+  declare name: string;
+  declare description: string | null;
+  declare address: string | null;
+  declare phone: string | null;
+  declare email: string | null;
+  declare latitude: number | null;
+  declare longitude: number | null;
+  declare reservationPercentageRequired: number;
+  declare createdAt: Date;
+  declare deletedAt: Date | null;
 }
 
 SportsComplex.init(

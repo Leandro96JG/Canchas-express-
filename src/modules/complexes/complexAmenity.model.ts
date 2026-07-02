@@ -6,9 +6,9 @@ interface ComplexAmenityAttributes {
   amenityId: number;
 }
 
-export class ComplexAmenity extends Model<ComplexAmenityAttributes> implements ComplexAmenityAttributes {
-  public complexId!: number;
-  public amenityId!: number;
+export class ComplexAmenity extends Model<ComplexAmenityAttributes>   implements ComplexAmenityAttributes {
+  declare complexId: number;
+  declare amenityId: number;
 }
 
 ComplexAmenity.init(

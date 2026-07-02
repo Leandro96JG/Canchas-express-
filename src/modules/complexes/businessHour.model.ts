@@ -11,12 +11,12 @@ interface BusinessHourAttributes {
 
 interface BusinessHourCreationAttributes extends Optional<BusinessHourAttributes, 'id'> {}
 
-export class BusinessHour extends Model<BusinessHourAttributes, BusinessHourCreationAttributes> implements BusinessHourAttributes {
-  public id!: number;
-  public complexId!: number;
-  public dayOfWeek!: number;
-  public openTime!: string;
-  public closeTime!: string;
+export class BusinessHour extends Model<BusinessHourAttributes, BusinessHourCreationAttributes>   implements BusinessHourAttributes {
+  declare id: number;
+  declare complexId: number;
+  declare dayOfWeek: number;
+  declare openTime: string;
+  declare closeTime: string;
 }
 
 BusinessHour.init(

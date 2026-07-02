@@ -8,9 +8,9 @@ interface PaymentMethodAttributes {
 
 interface PaymentMethodCreationAttributes extends Optional<PaymentMethodAttributes, 'id'> {}
 
-export class PaymentMethod extends Model<PaymentMethodAttributes, PaymentMethodCreationAttributes> implements PaymentMethodAttributes {
-  public id!: number;
-  public name!: string;
+export class PaymentMethod extends Model<PaymentMethodAttributes, PaymentMethodCreationAttributes>   implements PaymentMethodAttributes {
+  declare id: number;
+  declare name: string;
 }
 
 PaymentMethod.init(
